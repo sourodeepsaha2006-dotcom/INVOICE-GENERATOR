@@ -141,10 +141,10 @@ The Invoice Generator was developed collaboratively by four team members. Each m
 
 | **S. No.** | **Name** | **Contribution** |
 |:---:|:---|:---|
-| **1** | Sourodeep Saha |  |
-| **2** | Sounak Hazra |  |
-| **3** | Souri Mondal |  |
-| **4** | Sovan Dhal |  |
+| **1** | Sourodeep Saha | Responsible for preparing project documentation, explaining the program structure, writing comments, and organizing the project details. Also contributed to coding and maintaining the overall presentation of the project. |
+| **2** | Sounak Hazra | Handled major programming responsibilities, including implementing GST calculations (CGST and SGST), calculating the grand total, managing product records, and ensuring accurate invoice generation. |
+| **3** | Souri Mondal | Took responsibility for the most challenging programming tasks, including developing the main invoice generation logic, implementing product input and calculation processes, handling file operations using sys.stdout, and ensuring that the generated invoice is properly stored in a text file. |
+| **4** | Sovan Dhal | Contributed to coding, testing, debugging, and verifying the program's output. Also assisted in preparing and organizing project documentation and ensuring the program works correctly. |
  
 
 
