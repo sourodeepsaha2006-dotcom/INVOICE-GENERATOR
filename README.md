@@ -63,8 +63,6 @@ Retail-Shopping-Invoice-Generator/
 │   ├── Main Menu.png   
 │   └── Generated Invoice.png
 |
-├── docs/
-│   └── Project_Report.pdf
 └── LICENSE
 ```
 
