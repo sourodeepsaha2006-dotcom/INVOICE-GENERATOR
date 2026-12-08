@@ -17,7 +17,7 @@
 | **Lab Instructor** | Kingsuk Majumdar, Ph.D. (Engg.) |
 | **STA** | Mr. Rathin Roy |
 
-## Author
+## Group Members
 
 | **Student Name** | **University Roll Number** | **Dept.** |
 |---|---|---|
