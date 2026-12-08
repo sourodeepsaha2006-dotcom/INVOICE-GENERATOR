@@ -5,7 +5,7 @@ original_stdout = sys.stdout
 
 # Program to generate GST
 print("----------------------------------------")
-print("       SMART ELECTRONICS     ")
+print("       SMART BAZAR     ")
 print(" DURGAPUR, PASCHIM BARDAHMAN, W.B. ")
 print("--------------------------------------")
 
