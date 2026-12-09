@@ -191,7 +191,7 @@ The following test cases can be used to check the program's main operations. Rec
 
 ## ACKNOWLEDGEMENT
 
-We would like to express our sincere gratitude to our Lab Instructor, **Dr. Kingsuk Majumdar, Ph.D. (Engg.)**, and STA, **Mr. Rathin Roy**, along with the Department of Electrical Engineering, **Dr. B. C. Roy Engineering College, Durgapur**, for providing the opportunity to complete this Python Mini Project.
+We would like to express our sincere gratitude to our Lab Instructor, **Kingsuk Majumdar, Ph.D. (Engg.)**, and STA, **Mr. Rathin Roy**, along with the Department of Electrical Engineering, **Dr. B. C. Roy Engineering College, Durgapur**, for providing the opportunity to complete this Python Mini Project.
 
  
 ## Conclusion
